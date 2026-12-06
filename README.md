@@ -44,3 +44,7 @@ Detay için [LICENSE](LICENSE).
 
 ## Yazar
 Sencer Yazıcı - [senceryazici@gmail.com](mailto:senceryazici@gmail.com)
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
