@@ -1,3 +1,7 @@
+<!-- TEKNOFEST-REPOSITORY-NAME:START -->
+> **Canonical repository:** `teknofest-su-alti-simulatoru-dalgic`
+<!-- TEKNOFEST-REPOSITORY-NAME:END -->
+
 <p align="center">
   <a href="https://www.teknofest.org/">
     <img src="https://img.shields.io/badge/TEKNOFEST_PROJECT-ARAT_DYNAMICS-0B3D91?style=for-the-badge" alt="TEKNOFEST Project by Arat Dynamics" />
@@ -30,7 +34,7 @@ simülasyon ortamına aktarabilecek, ve bu repository üzerinde paylaşılan yar
 # Workspace klasörü oluşturulur
 mkdir -p ~/catkin_ws/src
 cd ~/catkin_ws/src
-git clone git@github.com:itu-auv/teknofest-simulator.git
+git clone git@github.com:itu-auv/teknofest-su-alti-simulatoru-dalgic.git
 cd ~/catkin_ws
 
 # Paket derlenir
